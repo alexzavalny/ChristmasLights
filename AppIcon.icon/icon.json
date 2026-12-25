@@ -1,0 +1,36 @@
+{
+  "fill": {
+    "solid": "extended-srgb:0.02200,0.05000,0.12000,1.00000"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "Lights.png",
+          "name": "Christmas Lights",
+          "position": {
+            "scale": 0.988,
+            "translation-in-points": [
+              5,
+              -13
+            ]
+          }
+        }
+      ],
+      "glass": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
