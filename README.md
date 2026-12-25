@@ -1,48 +1,48 @@
 <p align="center">
-  <img src="docs/images/garland.png" width="100%" alt="Значок Christmas Lights под гирляндой с переключателем на правом конце">
+  <img src="docs/images/garland.png" width="100%" alt="Christmas Lights app icon beneath a string of lights with a switch on the right">
 </p>
 
 <h1 align="center">Christmas Lights</h1>
 
 <p align="center">
-  Новогодняя гирлянда для macOS, которая тянется за курсором.
+  A string of lights that hangs below your Mac’s menu bar and dips toward your cursor.
 </p>
 <p align="center">
-  macOS 14+ &nbsp;·&nbsp; Swift &nbsp;·&nbsp; AppKit &nbsp;·&nbsp; <a href="#запуск">Как запустить</a>
+  macOS 14+ &nbsp;·&nbsp; Swift &nbsp;·&nbsp; AppKit &nbsp;·&nbsp; <a href="#build-and-run">Build and run</a>
 </p>
 
 <p align="center">
-  <img src="docs/images/hover.png" width="49%" alt="Гирлянда прогнулась под курсором, сиреневая лампочка стала крупнее">
-  <img src="docs/images/shatter.png" width="49%" alt="После третьего наведения от лампочки разлетаются осколки">
+  <img src="docs/images/hover.png" width="49%" alt="The wire dips and a purple bulb grows larger under the cursor">
+  <img src="docs/images/shatter.png" width="49%" alt="Glass shards fly from the same bulb on the third pass">
 </p>
 
-**Поймайте цвет.** Наведите курсор на лампочку. Она потянется к нему, замигает и начнёт менять цвет. Уберите курсор, чтобы оставить понравившийся оттенок.
+**Catch a color.** Hover over a bulb to make it blink and change colors. Move the cursor away to keep the color you like.
 
-**Попробуйте разбить лампочку.** Проведите по ней курсором три раза за две секунды. Стекло разлетится на осколки, а через пять секунд лампочка восстановится и снова загорится.
+**Break a bulb.** Pass your cursor over the same bulb three times in two seconds to shatter it. Five seconds later, it puts itself back together and lights up again.
 
-## Режимы
+## Light modes
 
-Кнопка под крайней правой лампочкой переключает режим сразу на всех экранах. Сама гирлянда пропускает щелчки мыши, так что под ней по-прежнему можно нажимать на кнопки и вкладки.
+Click the switch below the rightmost bulb to cycle through modes on all displays. The lights let clicks pass through, so you can still use the buttons and tabs underneath.
 
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/chase.png">
-    <img src="docs/images/modes.webp" width="100%" alt="Переключение режимов гирлянды с помощью кнопки в правом углу экрана">
+    <img src="docs/images/modes.webp" width="100%" alt="The switch on the right cycles through Chase, Pulse, Steady, and Twinkle">
   </picture>
 </p>
 
-| Режим | Как светятся лампочки |
+| Mode | What you’ll see |
 | --- | --- |
-| **Twinkle** | Каждая лампочка слегка мерцает в своём ритме. |
-| **Chase** | Волна света бежит по проводу слева направо. |
-| **Pulse** | Все лампочки плавно гаснут и загораются вместе. В темноте видны стекло и блики. |
-| **Steady** | Свет ровный, цвета меняются только при наведении. |
+| **Twinkle** | Each bulb flickers gently at its own pace. |
+| **Chase** | A wave of light travels from left to right. |
+| **Pulse** | The bulbs fade out and back in together. The colored glass still catches the light. |
+| **Steady** | The lights stay on. Bulbs change color only when you hover over them. |
 
-В первых трёх режимах каждые пять секунд одна случайная лампочка меняет цвет. Если в macOS включено «Уменьшение движения», гирлянда светит ровно.
+In the first three modes, one random bulb changes color every five seconds. With **Reduce Motion** enabled in macOS, the lights stay at a constant brightness.
 
-## Запуск
+## Build and run
 
-Для сборки нужен Xcode с поддержкой формата иконок `.icon`. Скопируйте команды в Терминал и нажмите Return.
+You’ll need a version of Xcode that supports the `.icon` format. Run these commands in Terminal.
 
 ```sh
 git clone https://github.com/alexzavalny/ChristmasLights.git
@@ -51,4 +51,4 @@ cd ChristmasLights
 open "Christmas Lights.app"
 ```
 
-Гирлянда появится под строкой меню на каждом экране. Через значок гирлянды в строке меню можно скрыть огоньки (**Hide Lights**), вернуть их (**Show Lights**) или выйти из приложения (**Quit Christmas Lights**).
+The lights appear below the menu bar on every display. Click the Christmas Lights icon in the menu bar to choose **Hide Lights**, **Show Lights**, or **Quit Christmas Lights**.
